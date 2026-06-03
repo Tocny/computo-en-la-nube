@@ -129,4 +129,20 @@ cd servicio-autos
 mvn test
 ```
 
+# Proyecto: Implementación de circuitbreaker con resilience4j.
+
+### Levantar el Eureka Server:
+```bash
+cd eureka-server
+mvn spring-boot:run
+```
+Se pueden consultar los microservicios que usan el manager en: http://localhost:8761/
+
+### Levantar el Servicio de autos:
+```bash
+cd servicio-autos
+mvn spring-boot:run
+```
+Pueden usarse las funciones de busqueda por id en la url: http://localhost:8001/
+
 
